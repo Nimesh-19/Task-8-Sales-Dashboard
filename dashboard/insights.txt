@@ -1,0 +1,11 @@
+Sales Dashboard Insights
+
+1. The West region recorded the highest total sales (approximately 0.73M), making it the top-performing region, followed closely by the East region (0.68M).
+
+2. The South region generated the lowest sales (around 0.39M), indicating potential opportunities for business expansion or improved marketing efforts in that area.
+
+3. Among product categories, Technology contributed the largest share of total sales (36.4%), followed by Furniture (32.3%) and Office Supplies (31.3%).
+
+4. The monthly sales trend shows a gradual decline over time after reaching an early peak, suggesting a slowdown in demand or seasonal variation.
+
+5. Sales performance is relatively balanced across categories, but regional performance shows noticeable differences, especially between West and South.
